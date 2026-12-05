@@ -1,0 +1,4 @@
+PyQt6>=6.4.0
+pillow
+pillow-heif
+send2trash

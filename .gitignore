@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# App-generated
+.ezdelete_trash/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

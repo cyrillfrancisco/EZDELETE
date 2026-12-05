@@ -1,0 +1,2 @@
+# Drop custom .ttf / .ttc fonts here (e.g. Space Grotesk, DM Sans).
+# The app loads them automatically if present; otherwise it falls back to system fonts.
