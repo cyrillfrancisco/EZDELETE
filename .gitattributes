@@ -1,0 +1,3 @@
+# Windows batch files must keep CRLF line endings to run correctly on double-click.
+# -text tells Git to store the bytes exactly as they are (no LF normalization).
+*.bat -text
